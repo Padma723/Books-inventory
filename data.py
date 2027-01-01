@@ -1,0 +1,122 @@
+BOOKS = [
+    {
+        "id": 1,
+        "title": "Python Crash Course",
+        "author": "Eric Matthes",
+        "genre": "tech",
+        "price": 500.0,
+        "year": 2019,
+        "in_stock": True,
+        "tags": ["Python", "Coding"],
+        "publisher": {"name": "No Starch Press", "country": "USA"},
+        "discount": None
+    },
+    {
+        "id": 2,
+        "title": "Wings of Fire",
+        "author": "A.P.J. Abdul Kalam",
+        "genre": "biography",
+        "price": 300.0,
+        "year": 1999,
+        "in_stock": True,
+        "tags": ["Life", "Inspiration"],
+        "publisher": {"name": "Universities Press", "country": "India"},
+        "discount": 10
+    },
+    {
+        "id": 3,
+        "title": "The Alchemist",
+        "author": "Paulo Coelho",
+        "genre": "fiction",
+        "price": 250.0,
+        "year": 1988,
+        "in_stock": False,
+        "tags": [],
+        "publisher": {"name": "HarperCollins", "country": "UK"},
+        "discount": None
+    },
+    {
+        "id": 4,
+        "title": "Atomic Habits",
+        "author": "James Clear",
+        "genre": "self-help",
+        "price": 450.0,
+        "year": 2018,
+        "in_stock": True,
+        "tags": ["Habits", "Productivity"],
+        "publisher": {"name": "Penguin", "country": "USA"},
+        "discount": 5
+    },
+    {
+        "id": 5,
+        "title": "Rich Dad Poor Dad",
+        "author": "Robert Kiyosaki",
+        "genre": "finance",
+        "price": 350.0,
+        "year": 1997,
+        "in_stock": True,
+        "tags": ["Money", "Finance"],
+        "publisher": {"name": "Plata Publishing", "country": "USA"},
+        "discount": None
+    },
+    {
+        "id": 6,
+        "title": "Harry Potter",
+        "author": "J.K. Rowling",
+        "genre": "fiction",
+        "price": 600.0,
+        "year": 1997,
+        "in_stock": False,
+        "tags": ["Magic", "Adventure"],
+        "publisher": {"name": "Bloomsbury", "country": "UK"},
+        "discount": 15
+    },
+    {
+        "id": 7,
+        "title": "Learning Java",
+        "author": "Patrick Niemeyer",
+        "genre": "tech",
+        "price": 550.0,
+        "year": 2020,
+        "in_stock": True,
+        "tags": ["Java", "Programming"],
+        "publisher": {"name": "O'Reilly", "country": "USA"},
+        "discount": None
+    },
+    {
+        "id": 8,
+        "title": "The Psychology of Money",
+        "author": "Morgan Housel",
+        "genre": "finance",
+        "price": 400.0,
+        "year": 2020,
+        "in_stock": True,
+        "tags": ["Money", "Psychology"],
+        "publisher": {"name": "Harriman House", "country": "UK"},
+        "discount": 10
+    },
+    {
+        "id": 9,
+        "title": "Think Like a Monk",
+        "author": "Jay Shetty",
+        "genre": "self-help",
+        "price": 320.0,
+        "year": 2020,
+        "in_stock": False,
+        "tags": ["Mindset", "Life"],
+        "publisher": {"name": "Simon & Schuster", "country": "USA"},
+        "discount": None
+    },
+    {
+        "id": 10,
+        "title": "Wings of the Universe",
+        "author": "Sample Author",
+        "genre": "fiction",
+        "price": 280.0,
+        "year": 2022,
+        "in_stock": True,
+        "tags": ["Adventure"],
+        "publisher": {"name": "Sample Publishers", "country": "India"},
+        "discount": 0
+    }
+]
